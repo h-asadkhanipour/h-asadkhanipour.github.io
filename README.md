@@ -17,7 +17,8 @@ Plain HTML, CSS and a little JavaScript. No build step. Edit `index.html` and pu
 - [x] Create `fa/index.html` (RTL, `lang="fa"`), same content in Persian, with the repo section
 - [x] Add a language link on `index.html` (to `/fa/`) and on `fa/index.html` (to `/`)
 - [x] Add `hreflang` alternate links in both pages
-- [ ] Commit and push `index.html`, `fa/index.html`, `repos.js`, `repos.json`, `scripts/update-repos.sh`, then check both pages live
+- [x] Commit and push `index.html`, `fa/index.html`, `repos.js`, `repos.json`, `scripts/update-repos.sh` (commit 92b3379); both pages are live, with the language links and the `#github` section present
+- [ ] In a browser, check that the repo list renders on https://h-asadkhanipour.github.io and https://h-asadkhanipour.github.io/fa/ (the list is filled in by JavaScript, so a plain page fetch only shows the fallback link "See my repositories on GitHub")
 - [ ] Note: `fa/index.html` has its own copy of the CSS; keep it in sync with `index.html` when styles change
 
 ## Decisions
