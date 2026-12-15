@@ -39,12 +39,14 @@ The article text lives only in this repo, in English and Persian. The dev-path r
   - Rust enforces memory safety without a garbage collector (ownership and borrow checker): https://www.wikipedia.org/wiki/Rust_language and https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/rust.html
   - Skills load in three stages (name and description at startup, full SKILL.md when the task matches, extra files and scripts as needed): https://agentskills.io/
   - Personas in system prompts: Zheng et al., EMNLP Findings 2024, https://aclanthology.org/2024.findings-emnlp.888/ (no improvement on factual questions, effect largely random)
-- [ ] Fix the drafts after the fact-check (both languages), then run `python3 scripts/build-articles.py`:
+- [x] Fixed the drafts after the fact-check (both languages, 2026-12-15), then ran `python3 scripts/build-articles.py`:
   - Applets: change "mainly because of security problems" to "because of security problems and because browsers removed plugin support" (the sources give both reasons)
   - "Act as a senior developer": the study tested factual questions, not code; say "on factual questions" or drop the claim
   - "Java made garbage collection mainstream and was not faster than C++": no source found yet; soften to "its selling points were safety and portability" or find a benchmark source
   - "AI works better with languages that have a lot of public code": no source found yet; keep it as my own observation ("in my experience") or find a source
   - Keep "I think" on the Rust and AI point, because it is an opinion
+  - Done: the Java sentence now says its selling points were safety and portability; the applet sentence gives both reasons; the persona sentence cites the 2024 study and says "factual questions"; the public-code sentence says "in my experience"
+- [ ] Optional: add a short Sources list (the links above) at the end of both articles; `scripts/build-articles.py` needs link support (`[text](url)`) first
 - [ ] Keep the AI-assisted footer line in both drafts (`personal-branding-plan.md`, section 8: label AI-assisted work)
 - [x] Article pages: `scripts/build-articles.py` (Python standard library only) generates `articles/ai-era-software/index.html` and `fa/articles/ai-era-software/index.html` from the md files, styled by `article.css`
 - [x] Added an Articles section and a nav link to `index.html` and `fa/index.html`; the article pages carry `hreflang` alternates and a language link between them

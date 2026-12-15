@@ -4,7 +4,7 @@
 
 ## 1. Why languages kept changing
 
-Every new language solved the problem that hurt most at the time. C grew out of B, which came from BCPL, and gave programmers speed and control. As programs grew, C++ added classes so that large code could be organized. Java then made garbage collection and a portable virtual machine mainstream: one program for many machines, and no manual memory bugs. It was not faster than C++; it was safer and more portable. Java applets were a bold idea for running code in the browser, but they did not last, mainly because of security problems, and JavaScript took over the browser instead.
+Every new language solved the problem that hurt most at the time. C grew out of B, which came from BCPL, and gave programmers speed and control. As programs grew, C++ added classes so that large code could be organized. Java then offered garbage collection and a portable virtual machine: one program for many machines, and no manual memory bugs. Its selling points were safety and portability. Java applets were a bold idea for running code in the browser, but they did not last, because of security problems and because browsers removed plugin support, and JavaScript took over the browser instead.
 
 After that the bottleneck moved. For most applications the machine was fast enough, but teams were hard to coordinate. So the industry produced frameworks (Spring, Django, FastAPI) and working methods (domain-driven design, test-driven development, spec-driven development). Better languages kept appearing, but the language alone was no longer the main lever.
 
@@ -16,7 +16,7 @@ Typing code became cheap. Checking code became the expensive part. That changes 
 - Easy to read and review matters more, because I still read the code that matters: money, security, core rules.
 - Strict matters most. Strong types, explicit errors and no hidden nulls turn many AI mistakes into build failures, at no cost in tokens or attention.
 
-I think this is one reason Rust is attractive in AI-assisted work: its strictness is painful for a human, but not for an AI that iterates against compiler messages. That does not mean everyone should pick it. The right language still depends on the application, and AI works better with languages that have a lot of public code, which protects the established ones. My prediction: fewer new general-purpose languages, more strict languages becoming popular, and more small domain-specific ones.
+I think this is one reason Rust is attractive in AI-assisted work: its strictness is painful for a human, but not for an AI that iterates against compiler messages. That does not mean everyone should pick it. The right language still depends on the application, and in my experience AI works better with languages that have a lot of public code, which protects the established ones. My prediction: fewer new general-purpose languages, more strict languages becoming popular, and more small domain-specific ones.
 
 ## 3. Not everything should be a skill
 
@@ -29,7 +29,7 @@ Put each rule in the cheapest layer that can enforce it:
 
 Example: a quick "save" commit is a shell alias, not AI. A milestone commit with a good message is a skill I call when a checklist item is done. The full test suite runs in CI, not in every AI round.
 
-A skill is a procedure plus domain knowledge. A line like "act as a senior developer" adds little. What decides whether a skill gets used is its short description, because that is what the model reads to decide whether to load the rest of the file.
+A skill is a procedure plus domain knowledge. A line like "act as a senior developer" adds little on its own; a 2024 study found that personas in system prompts did not improve accuracy on factual questions. What decides whether a skill gets used is its short description, because that is what the model reads to decide whether to load the rest of the file.
 
 ## 4. The ocean of md files
 
