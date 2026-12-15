@@ -10,7 +10,7 @@ Plain HTML, CSS and a little JavaScript. No build step. Edit `index.html` and pu
 
 ## Articles
 
-Article text lives in `articles/<slug>/en.md` and `articles/<slug>/fa.md`. `python3 scripts/build-articles.py` generates the HTML pages (`articles/<slug>/index.html` and `fa/articles/<slug>/index.html`) from them, using `article.css`. Edit the md files, run the script, then commit the md files and the generated HTML.
+Article text lives in `articles/<slug>/en.md` and `articles/<slug>/fa.md`. `python3 scripts/build-articles.py` generates the HTML pages (`articles/<slug>/index.html` and `fa/articles/<slug>/index.html`) from them, using `article.css`. Edit the md files, run the script, then commit the md files and the generated HTML. To preview locally, run `python3 -m http.server 8000` in the repo root and open `http://localhost:8000/articles/ai-era-software/` and `http://localhost:8000/fa/articles/ai-era-software/` (the pages use root-relative paths like `/article.css`, so they must be served from the root, not opened as files).
 
 ## Tasks
 
