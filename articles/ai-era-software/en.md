@@ -1,16 +1,16 @@
 # The language matters less than the feedback loop
 
-*What I think changes in software when AI writes most of the code. Notes from my own projects.*
+*My view on what changes in software development when AI writes most of the code, based on my own projects.*
 
-## 1. Why languages kept changing
+## 1. Why programming languages kept changing
 
-Every new language solved the problem that hurt most at the time. C grew out of B, which came from BCPL, and gave programmers speed and control. As programs grew, C++ added classes so that large code could be organized. Java then offered garbage collection and a portable virtual machine: one program for many machines, and no manual memory bugs. Its selling points were safety and portability. Java applets were a bold idea for running code in the browser, but they did not last, because of security problems and because browsers removed plugin support, and JavaScript took over the browser instead.
+Every new programming language solved the problem that hurt most at the time. C grew out of B, which came from BCPL, and gave programmers speed and control. As programs grew, C++ added classes so that large code could be organized. Java then offered garbage collection and a portable virtual machine: one program for many machines, and no manual memory bugs. Its selling points were safety and portability. Java applets were a bold idea for running code in the browser, but they did not last, because of security problems and because browsers removed plugin support, and JavaScript took over the browser instead.
 
-After that the bottleneck moved. For most applications the machine was fast enough, but teams were hard to coordinate. So the industry produced frameworks (Spring, Django, FastAPI) and working methods (domain-driven design, test-driven development, spec-driven development). Better languages kept appearing, but the language alone was no longer the main lever.
+After that, the biggest problem in programming changed. For most applications the machine was fast enough, but coordinating the people on a team was hard. So the industry produced frameworks (Spring, Django, FastAPI) and working methods (domain-driven design, test-driven development, spec-driven development). Better programming languages kept appearing, but choosing a language alone was no longer the biggest factor in improving the work.
 
 ## 2. What AI changes
 
-Typing code became cheap. Checking code became the expensive part. That changes what I want from a language:
+Typing code became cheap. Checking code became the expensive part. That changes what I expect from a programming language:
 
 - Easy to write matters less, because an AI does not mind verbose syntax.
 - Easy to read and review matters more, because I still read the code that matters: money, security, core rules.
@@ -59,7 +59,7 @@ Everything is tracked in a checklist, which is the single source of truth. Each 
 
 ## 7. The thesis
 
-The value of a language is now the quality of the feedback it gives. The human job moves from writing code to writing the independent check: acceptance criteria written before generation, by someone other than whoever wrote the code.
+The value of a programming language is now the quality of the feedback it gives. The human job moves from writing code to writing the independent check: acceptance criteria written before generation, by someone other than whoever wrote the code.
 
 Without that, the loop can be gamed. An AI told to make the tests pass can weaken the tests, and if one model writes both the code and the tests, a misunderstood requirement passes everywhere. No loop catches a wrong requirement. That part stays human.
 

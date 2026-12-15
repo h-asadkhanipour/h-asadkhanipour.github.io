@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The language matters less than the feedback loop — H. Asadkhanipour</title>
-<meta name="description" content="What I think changes in software when AI writes most of the code. Notes from my own projects.">
+<meta name="description" content="My view on what changes in software development when AI writes most of the code, based on my own projects.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0F1419">
 <link rel="canonical" href="https://h-asadkhanipour.github.io/articles/ai-era-software/">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="article">
 
 <meta property="og:title" content="The language matters less than the feedback loop">
-<meta property="og:description" content="What I think changes in software when AI writes most of the code. Notes from my own projects.">
+<meta property="og:description" content="My view on what changes in software development when AI writes most of the code, based on my own projects.">
 <meta property="og:url" content="https://h-asadkhanipour.github.io/articles/ai-era-software/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F1419'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%234FD1C5'%3EHA%3C/text%3E%3C/svg%3E">
@@ -52,12 +52,12 @@
   <main id="main">
     <article>
       <h1>The language matters less than the feedback loop</h1>
-      <p class="subtitle">What I think changes in software when AI writes most of the code. Notes from my own projects.</p>
-      <h2>1. Why languages kept changing</h2>
-      <p>Every new language solved the problem that hurt most at the time. C grew out of B, which came from BCPL, and gave programmers speed and control. As programs grew, C++ added classes so that large code could be organized. Java then offered garbage collection and a portable virtual machine: one program for many machines, and no manual memory bugs. Its selling points were safety and portability. Java applets were a bold idea for running code in the browser, but they did not last, because of security problems and because browsers removed plugin support, and JavaScript took over the browser instead.</p>
-      <p>After that the bottleneck moved. For most applications the machine was fast enough, but teams were hard to coordinate. So the industry produced frameworks (Spring, Django, FastAPI) and working methods (domain-driven design, test-driven development, spec-driven development). Better languages kept appearing, but the language alone was no longer the main lever.</p>
+      <p class="subtitle">My view on what changes in software development when AI writes most of the code, based on my own projects.</p>
+      <h2>1. Why programming languages kept changing</h2>
+      <p>Every new programming language solved the problem that hurt most at the time. C grew out of B, which came from BCPL, and gave programmers speed and control. As programs grew, C++ added classes so that large code could be organized. Java then offered garbage collection and a portable virtual machine: one program for many machines, and no manual memory bugs. Its selling points were safety and portability. Java applets were a bold idea for running code in the browser, but they did not last, because of security problems and because browsers removed plugin support, and JavaScript took over the browser instead.</p>
+      <p>After that, the biggest problem in programming changed. For most applications the machine was fast enough, but coordinating the people on a team was hard. So the industry produced frameworks (Spring, Django, FastAPI) and working methods (domain-driven design, test-driven development, spec-driven development). Better programming languages kept appearing, but choosing a language alone was no longer the biggest factor in improving the work.</p>
       <h2>2. What AI changes</h2>
-      <p>Typing code became cheap. Checking code became the expensive part. That changes what I want from a language:</p>
+      <p>Typing code became cheap. Checking code became the expensive part. That changes what I expect from a programming language:</p>
       <ul><li>Easy to write matters less, because an AI does not mind verbose syntax.</li><li>Easy to read and review matters more, because I still read the code that matters: money, security, core rules.</li><li>Strict matters most. Strong types, explicit errors and no hidden nulls turn many AI mistakes into build failures, at no cost in tokens or attention.</li></ul>
       <p>I think this is one reason Rust is attractive in AI-assisted work: its strictness is painful for a human, but not for an AI that iterates against compiler messages. That does not mean everyone should pick it. The right language still depends on the application, and in my experience AI works better with languages that have a lot of public code, which protects the established ones. My prediction: fewer new general-purpose languages, more strict languages becoming popular, and more small domain-specific ones.</p>
       <h2>3. Not everything should be a skill</h2>
@@ -76,7 +76,7 @@
       <p>I write the md first, then the code, then I ask the AI to explore the code and save the result back into md. The final check is a diagram of the code, to see that its logic is what I wanted. I never trust the AI with the frontend: I inspect it myself and send screenshots with a UI/UX audit prompt.</p>
       <p>Everything is tracked in a checklist, which is the single source of truth. Each item is done in a fresh session: I give the project structure, a fixed reply format and the checklist, so the work survives lost context. I call this checklist driven design. It says nothing about code structure (that is left to DDD or whatever fits); it controls how work is tracked and finished.</p>
       <h2>7. The thesis</h2>
-      <p>The value of a language is now the quality of the feedback it gives. The human job moves from writing code to writing the independent check: acceptance criteria written before generation, by someone other than whoever wrote the code.</p>
+      <p>The value of a programming language is now the quality of the feedback it gives. The human job moves from writing code to writing the independent check: acceptance criteria written before generation, by someone other than whoever wrote the code.</p>
       <p>Without that, the loop can be gamed. An AI told to make the tests pass can weaken the tests, and if one model writes both the code and the tests, a misunderstood requirement passes everywhere. No loop catches a wrong requirement. That part stays human.</p>
       <h2>Sources</h2>
       <ul><li>C++ began as "C with Classes": <a href="https://softwarepreservation.computerhistory.org/c_plus_plus" rel="noopener">C++ History Collection (Computer History Museum)</a></li><li>Why Java applets ended: <a href="https://www.infoq.com/news/2021/03/end-of-applets/" rel="noopener">InfoQ, the end of Java applets</a></li><li>Rust and memory safety without a garbage collector: <a href="https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/rust.html" rel="noopener">Cornell CS 3410 notes on Rust</a></li><li>How skills are loaded: <a href="https://agentskills.io/" rel="noopener">Agent Skills overview</a></li><li>Personas in prompts: <a href="https://aclanthology.org/2024.findings-emnlp.888/" rel="noopener">Zheng et al., EMNLP Findings 2024</a></li></ul>
