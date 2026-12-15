@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The language matters less than the feedback loop — H. Asadkhanipour</title>
+<meta name="description" content="What I think changes in software when AI writes most of the code. Notes from my own projects.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0F1419">
+<link rel="canonical" href="https://h-asadkhanipour.github.io/articles/ai-era-software/">
+<link rel="alternate" hreflang="en" href="https://h-asadkhanipour.github.io/articles/ai-era-software/">
+<link rel="alternate" hreflang="fa" href="https://h-asadkhanipour.github.io/fa/articles/ai-era-software/">
+<link rel="alternate" hreflang="x-default" href="https://h-asadkhanipour.github.io/articles/ai-era-software/">
+<meta property="og:type" content="article">
+
+<meta property="og:title" content="The language matters less than the feedback loop">
+<meta property="og:description" content="What I think changes in software when AI writes most of the code. Notes from my own projects.">
+<meta property="og:url" content="https://h-asadkhanipour.github.io/articles/ai-era-software/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F1419'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%234FD1C5'%3EHA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/article.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The language matters less than the feedback loop", "author": {"@type": "Person", "name": "H. Asadkhanipour", "url": "https://h-asadkhanipour.github.io/"}, "inLanguage": "en", "mainEntityOfPage": "https://h-asadkhanipour.github.io/articles/ai-era-software/"}</script>
+<script>
+(function(){
+  try{
+    var t = window.localStorage.getItem('site-theme');
+    if(!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches){ t = 'light'; }
+    if(t === 'light'){ document.documentElement.setAttribute('data-theme', 'light'); }
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+
+  <header class="top" id="top">
+    <a class="back" href="/">Home</a>
+    <div class="top-actions">
+      <a class="pill" href="/fa/articles/ai-era-software/" lang="fa" hreflang="fa">فارسی</a>
+      <button class="pill" id="themeToggle" type="button" aria-label="Switch to light theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <span id="themeLabel">Light</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <h1>The language matters less than the feedback loop</h1>
+      <p class="subtitle">What I think changes in software when AI writes most of the code. Notes from my own projects.</p>
+      <h2>1. Why languages kept changing</h2>
+      <p>Every new language solved the problem that hurt most at the time. C grew out of B, which came from BCPL, and gave programmers speed and control. As programs grew, C++ added classes so that large code could be organized. Java then made garbage collection and a portable virtual machine mainstream: one program for many machines, and no manual memory bugs. It was not faster than C++; it was safer and more portable. Java applets were a bold idea for running code in the browser, but they did not last, mainly because of security problems, and JavaScript took over the browser instead.</p>
+      <p>After that the bottleneck moved. For most applications the machine was fast enough, but teams were hard to coordinate. So the industry produced frameworks (Spring, Django, FastAPI) and working methods (domain-driven design, test-driven development, spec-driven development). Better languages kept appearing, but the language alone was no longer the main lever.</p>
+      <h2>2. What AI changes</h2>
+      <p>Typing code became cheap. Checking code became the expensive part. That changes what I want from a language:</p>
+      <ul><li>Easy to write matters less, because an AI does not mind verbose syntax.</li><li>Easy to read and review matters more, because I still read the code that matters: money, security, core rules.</li><li>Strict matters most. Strong types, explicit errors and no hidden nulls turn many AI mistakes into build failures, at no cost in tokens or attention.</li></ul>
+      <p>I think this is one reason Rust is attractive in AI-assisted work: its strictness is painful for a human, but not for an AI that iterates against compiler messages. That does not mean everyone should pick it. The right language still depends on the application, and AI works better with languages that have a lot of public code, which protects the established ones. My prediction: fewer new general-purpose languages, more strict languages becoming popular, and more small domain-specific ones.</p>
+      <h2>3. Not everything should be a skill</h2>
+      <p>Put each rule in the cheapest layer that can enforce it:</p>
+      <ol><li>A script, alias, hook or CI job: deterministic and free.</li><li>An always-loaded rules file: short rules needed every time.</li><li>A skill: a situational procedure that needs judgment, ideally called by me by name.</li><li>A one-off prompt.</li></ol>
+      <p>Example: a quick "save" commit is a shell alias, not AI. A milestone commit with a good message is a skill I call when a checklist item is done. The full test suite runs in CI, not in every AI round.</p>
+      <p>A skill is a procedure plus domain knowledge. A line like "act as a senior developer" adds little. What decides whether a skill gets used is its short description, because that is what the model reads to decide whether to load the rest of the file.</p>
+      <h2>4. The ocean of md files</h2>
+      <p>Markdown became memory (notes and handoff files between sessions), instructions (rules files and skills) and requirements (specs and checklists). It works because it is plain text: it can be diffed, versioned, and read by humans and models.</p>
+      <p>But markdown is not a programming language. It has no semantics, and a model may read the same file slightly differently each time. It is not a database either: no queries, no constraints, and no guarantee that two files agree. The real risks are stale files, contradictions and context bloat.</p>
+      <p>My rule: each fact lives in exactly one place, and everything else points to it. When code and md disagree, the code wins for what exists, and the md wins for what should exist.</p>
+      <h2>5. Methodologies are feedback loops</h2>
+      <div class="table-wrap"><table><thead><tr><th scope="col">Practice</th><th scope="col">What it checks</th><th scope="col">Use it where</th></tr></thead><tbody><tr><td>Spec / checklist</td><td>Are we building the right thing?</td><td>Any work that spans several files or sessions</td></tr><tr><td>DDD</td><td>Does the code model the business correctly?</td><td>Complex, rule-heavy domains: money, installments, commissions, settlements</td></tr><tr><td>TDD</td><td>Does this unit behave as specified?</td><td>Pure logic with exact rules: fee calculation, installment schedules</td></tr><tr><td>CI/CD</td><td>Does everything still work together?</td><td>Always, as the automatic gate</td></tr><tr><td>Manual inspection</td><td>Does it look and feel right?</td><td>Frontend and UX</td></tr></tbody></table></div>
+      <p>Mixing them is not a compromise. Each one fits the kind of error I fear in that layer.</p>
+      <h2>6. My workflow</h2>
+      <p>I write the md first, then the code, then I ask the AI to explore the code and save the result back into md. The final check is a diagram of the code, to see that its logic is what I wanted. I never trust the AI with the frontend: I inspect it myself and send screenshots with a UI/UX audit prompt.</p>
+      <p>Everything is tracked in a checklist, which is the single source of truth. Each item is done in a fresh session: I give the project structure, a fixed reply format and the checklist, so the work survives lost context. I call this checklist driven design. It says nothing about code structure (that is left to DDD or whatever fits); it controls how work is tracked and finished.</p>
+      <h2>7. The thesis</h2>
+      <p>The value of a language is now the quality of the feedback it gives. The human job moves from writing code to writing the independent check: acceptance criteria written before generation, by someone other than whoever wrote the code.</p>
+      <p>Without that, the loop can be gamed. An AI told to make the tests pass can weaken the tests, and if one model writes both the code and the tests, a misunderstood requirement passes everywhere. No loop catches a wrong requirement. That part stays human.</p>
+      <p><em>Drafted with AI assistance and edited by me.</em></p>
+    </article>
+  </main>
+
+  <footer>
+    <div>© 2026 H. Asadkhanipour</div>
+    <div>
+      <a href="/">Home</a>
+      <a href="/fa/articles/ai-era-software/" lang="fa" hreflang="fa">فارسی</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var STORAGE_KEY = 'site-theme';
+  var L = {"toLight": "Switch to light theme", "toDark": "Switch to dark theme", "light": "Light", "dark": "Dark"};
+  var root = document.documentElement;
+  var toggle = document.getElementById('themeToggle');
+  var label = document.getElementById('themeLabel');
+  var meta = document.querySelector('meta[name="theme-color"]');
+
+  function safeGet(){
+    try { return window.localStorage.getItem(STORAGE_KEY); }
+    catch(e){ return null; }
+  }
+  function safeSet(value){
+    try { window.localStorage.setItem(STORAGE_KEY, value); }
+    catch(e){ /* storage unavailable */ }
+  }
+
+  function apply(theme){
+    if(theme === 'light'){
+      root.setAttribute('data-theme', 'light');
+      label.textContent = L.dark;
+      toggle.setAttribute('aria-label', L.toDark);
+      if(meta){ meta.setAttribute('content', '#F7F5F0'); }
+    } else {
+      root.removeAttribute('data-theme');
+      label.textContent = L.light;
+      toggle.setAttribute('aria-label', L.toLight);
+      if(meta){ meta.setAttribute('content', '#0F1419'); }
+    }
+  }
+
+  var saved = safeGet();
+  var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+  apply(saved || (prefersLight ? 'light' : 'dark'));
+
+  toggle.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+    var next = current === 'light' ? 'dark' : 'light';
+    apply(next);
+    safeSet(next);
+  });
+})();
+</script>
+</body>
+</html>

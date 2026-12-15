@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>زبان برنامه‌نویسی کمتر از حلقه بازخورد اهمیت دارد — H. Asadkhanipour</title>
+<meta name="description" content="وقتی هوش مصنوعی بیشتر کد را می‌نویسد، به نظر من چه چیزی در نرم‌افزار عوض می‌شود. یادداشت‌هایی از پروژه‌های خودم.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0F1419">
+<link rel="canonical" href="https://h-asadkhanipour.github.io/fa/articles/ai-era-software/">
+<link rel="alternate" hreflang="en" href="https://h-asadkhanipour.github.io/articles/ai-era-software/">
+<link rel="alternate" hreflang="fa" href="https://h-asadkhanipour.github.io/fa/articles/ai-era-software/">
+<link rel="alternate" hreflang="x-default" href="https://h-asadkhanipour.github.io/articles/ai-era-software/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:title" content="زبان برنامه‌نویسی کمتر از حلقه بازخورد اهمیت دارد">
+<meta property="og:description" content="وقتی هوش مصنوعی بیشتر کد را می‌نویسد، به نظر من چه چیزی در نرم‌افزار عوض می‌شود. یادداشت‌هایی از پروژه‌های خودم.">
+<meta property="og:url" content="https://h-asadkhanipour.github.io/fa/articles/ai-era-software/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F1419'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%234FD1C5'%3EHA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/article.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "زبان برنامه‌نویسی کمتر از حلقه بازخورد اهمیت دارد", "author": {"@type": "Person", "name": "H. Asadkhanipour", "url": "https://h-asadkhanipour.github.io/"}, "inLanguage": "fa", "mainEntityOfPage": "https://h-asadkhanipour.github.io/fa/articles/ai-era-software/"}</script>
+<script>
+(function(){
+  try{
+    var t = window.localStorage.getItem('site-theme');
+    if(!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches){ t = 'light'; }
+    if(t === 'light'){ document.documentElement.setAttribute('data-theme', 'light'); }
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">پرش به محتوا</a>
+<div class="wrap">
+
+  <header class="top" id="top">
+    <a class="back" href="/fa/">صفحه اصلی</a>
+    <div class="top-actions">
+      <a class="pill" href="/articles/ai-era-software/" lang="en" hreflang="en">English</a>
+      <button class="pill" id="themeToggle" type="button" aria-label="تغییر به تم روشن">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <span id="themeLabel">روشن</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <h1>زبان برنامه‌نویسی کمتر از حلقه بازخورد اهمیت دارد</h1>
+      <p class="subtitle">وقتی هوش مصنوعی بیشتر کد را می‌نویسد، به نظر من چه چیزی در نرم‌افزار عوض می‌شود. یادداشت‌هایی از پروژه‌های خودم.</p>
+      <h2>۱. چرا زبان‌ها مدام عوض شدند</h2>
+      <p>هر زبان جدید مشکلی را حل کرد که در آن زمان بیشتر از همه آزار می‌داد. C از B آمد و B از BCPL، و به برنامه‌نویس‌ها سرعت و کنترل داد. وقتی برنامه‌ها بزرگ شدند، C++ مفهوم کلاس را به C اضافه کرد تا سازمان‌دهی کد بزرگ ممکن شود. بعد جاوا با ماشین مجازی قابل‌حمل و مدیریت خودکار حافظه (garbage collection) فراگیر شد: یک برنامه برای ماشین‌های مختلف و بدون خطاهای دستی حافظه. جاوا از C++ سریع‌تر نبود؛ امن‌تر و قابل‌حمل‌تر بود. اپلت‌های جاوا ایده‌ی جسورانه‌ای برای اجرای کد در مرورگر بودند، اما عمدتاً به‌خاطر مشکلات امنیتی ماندگار نشدند و جاوااسکریپت جای آن‌ها را در مرورگر گرفت.</p>
+      <p>بعد از آن گلوگاه جابه‌جا شد. برای بیشتر برنامه‌ها ماشین به‌اندازه‌ی کافی سریع بود، اما هماهنگی تیم‌ها سخت بود. پس فریم‌ورک‌ها (Spring، Django، FastAPI) و روش‌های کار (طراحی دامنه‌محور یا DDD، توسعه آزمون‌محور یا TDD، توسعه مبتنی بر مشخصات یا SDD) ساخته شدند. زبان‌های بهتر همچنان می‌آمدند، اما زبان به‌تنهایی دیگر اهرم اصلی نبود.</p>
+      <h2>۲. هوش مصنوعی چه چیزی را عوض می‌کند</h2>
+      <p>نوشتن کد ارزان شد؛ بررسی کد گران شد. این، چیزی را که از یک زبان می‌خواهم عوض می‌کند:</p>
+      <ul><li>راحت نوشتن کمتر مهم است، چون هوش مصنوعی از نحو پرحرف ناراحت نمی‌شود.</li><li>راحت خواندن و بازبینی کردن مهم‌تر است، چون کدهای حساس (پول، امنیت، قوانین اصلی) را هنوز خودم می‌خوانم.</li><li>سخت‌گیر بودن از همه مهم‌تر است. نوع‌های قوی، خطاهای صریح و نبودن null پنهان، بسیاری از اشتباهات هوش مصنوعی را به خطای ساخت (build) تبدیل می‌کنند، بدون هزینه‌ی توکن یا توجه من.</li></ul>
+      <p>به گمانم یکی از دلایل جذابیت Rust در کار با هوش مصنوعی همین است: سخت‌گیری‌اش برای آدم دردسر است، اما برای هوش مصنوعی‌ای که با پیام‌های کامپایلر کدش را اصلاح می‌کند مشکلی نیست. این به این معنی نیست که همه باید Rust انتخاب کنند. زبان درست هنوز به برنامه بستگی دارد، و هوش مصنوعی روی زبان‌هایی که کد عمومی زیادی دارند بهتر عمل می‌کند، که به نفع زبان‌های جاافتاده است. پیش‌بینی من: زبان همه‌منظوره‌ی جدید کمتر، زبان‌های سخت‌گیر محبوب‌تر، و زبان‌های کوچک تخصصی بیشتر.</p>
+      <h2>۳. همه‌چیز نباید «اسکیل» شود</h2>
+      <p>هر قانون را در ارزان‌ترین لایه‌ای بگذار که می‌تواند آن را اجرا کند:</p>
+      <ol><li>اسکریپت، alias، hook یا CI: قطعی و رایگان.</li><li>فایل قواعدی که همیشه بارگذاری می‌شود: قاعده‌های کوتاهی که هر بار لازم‌اند.</li><li>اسکیل (skill): روالی موقعیتی که قضاوت می‌خواهد، ترجیحاً با اسم خودم صدا زده شود.</li><li>پرامپت یک‌بارمصرف.</li></ol>
+      <p>مثال: کامیت سریع «save» یک alias شل است، نه هوش مصنوعی. کامیت مرحله‌ای با پیام خوب، اسکیلی است که وقتی یک آیتم چک‌لیست تمام شد صدایش می‌زنم. تست کامل در CI اجرا می‌شود، نه در هر دور کار با هوش مصنوعی.</p>
+      <p>اسکیل یعنی روال به‌علاوه‌ی دانش حوزه. جمله‌ای مثل «مثل یک برنامه‌نویس ارشد رفتار کن» چیز زیادی اضافه نمی‌کند. چیزی که تعیین می‌کند اسکیل استفاده شود یا نه، توضیح کوتاه آن است، چون مدل برای تصمیم‌گیری درباره‌ی بارگذاری بقیه‌ی فایل همان را می‌خواند.</p>
+      <h2>۴. اقیانوس فایل‌های md</h2>
+      <p>Markdown شده حافظه (یادداشت‌ها و فایل‌های تحویل کار بین نشست‌ها)، دستورالعمل (فایل قواعد و اسکیل‌ها) و نیازمندی (مشخصات و چک‌لیست). جواب می‌دهد چون متن ساده است: قابل مقایسه (diff)، قابل نسخه‌بندی و قابل خواندن برای آدم و مدل.</p>
+      <p>اما markdown زبان برنامه‌نویسی نیست. معناشناسی ندارد و مدل ممکن است یک فایل را هر بار کمی متفاوت بخواند. پایگاه داده هم نیست: پرس‌وجو ندارد، قید ندارد و تضمینی نیست که دو فایل با هم هم‌خوان باشند. خطرهای واقعی فایل‌های کهنه، تناقض و پر شدن زمینه (context) هستند.</p>
+      <p>قاعده‌ی من: هر واقعیت دقیقاً در یک جا زندگی می‌کند و بقیه به آن اشاره می‌کنند. وقتی کد و md با هم نمی‌خوانند، کد برای «آنچه هست» برنده است و md برای «آنچه باید باشد».</p>
+      <h2>۵. روش‌ها همه حلقه‌ی بازخورد هستند</h2>
+      <div class="table-wrap"><table><thead><tr><th scope="col">روش</th><th scope="col">چه چیزی را بررسی می‌کند</th><th scope="col">کجا استفاده شود</th></tr></thead><tbody><tr><td>مشخصات / چک‌لیست</td><td>آیا چیز درست را می‌سازیم؟</td><td>هر کاری که چند فایل یا چند نشست را در بر می‌گیرد</td></tr><tr><td>DDD</td><td>آیا کد، کسب‌وکار را درست مدل می‌کند؟</td><td>دامنه‌های پیچیده و پر از قانون مثل پول، اقساط، کمیسیون و تسویه</td></tr><tr><td>TDD</td><td>آیا این واحد طبق مشخصات رفتار می‌کند؟</td><td>منطق محض با قواعد دقیق مثل محاسبه کارمزد و جدول اقساط</td></tr><tr><td>CI/CD</td><td>آیا همه‌چیز هنوز با هم کار می‌کند؟</td><td>همیشه، به‌عنوان دروازه‌ی خودکار</td></tr><tr><td>بازبینی دستی</td><td>آیا درست به نظر می‌رسد؟</td><td>فرانت‌اند و تجربه کاربری</td></tr></tbody></table></div>
+      <p>ترکیب کردن این روش‌ها سازش نیست. هر کدام با نوع خطایی می‌خواند که در آن لایه از آن می‌ترسم.</p>
+      <h2>۶. روش کار من</h2>
+      <p>اول md را می‌نویسم، بعد کد، بعد از هوش مصنوعی می‌خواهم کد را بررسی کند و نتیجه را دوباره در md ذخیره کند. بررسی نهایی یک نمودار از کد است تا ببینم منطقش همان است که می‌خواستم. فرانت‌اند را هرگز به هوش مصنوعی نمی‌سپارم: خودم بازرسی‌اش می‌کنم و اسکرین‌شات‌ها را با یک پرامپت ممیزی UI/UX می‌فرستم.</p>
+      <p>همه‌چیز در یک چک‌لیست پیگیری می‌شود که تنها منبع حقیقت است. هر آیتم در یک نشست تازه انجام می‌شود: ساختار پروژه، یک قالب پاسخ ثابت و چک‌لیست را می‌دهم تا کار با از دست رفتن زمینه از بین نرود. اسمش را «طراحی چک‌لیست‌محور» (checklist driven design) گذاشته‌ام. درباره‌ی ساختار کد چیزی نمی‌گوید و آن را به DDD یا هر چیز مناسب دیگری می‌سپارد؛ فقط نحوه‌ی پیگیری و پایان دادن کار را کنترل می‌کند.</p>
+      <h2>۷. نتیجه</h2>
+      <p>ارزش یک زبان حالا کیفیت بازخوردی است که می‌دهد. کار آدم از نوشتن کد به نوشتن «بررسی مستقل» می‌رسد: معیارهای پذیرش که پیش از تولید کد و توسط کسی غیر از نویسنده‌ی کد نوشته شده‌اند.</p>
+      <p>بدون آن، حلقه قابل دور زدن است. هوش مصنوعی‌ای که به او گفته شده «تست‌ها را سبز کن» می‌تواند تست‌ها را ضعیف کند، و اگر یک مدل هم کد و هم تست را بنویسد، یک برداشت اشتباه از نیازمندی همه‌جا قبول می‌شود. هیچ حلقه‌ای نیازمندی اشتباه را نمی‌گیرد. این بخش، انسانی می‌ماند.</p>
+      <p><em>با کمک هوش مصنوعی نوشته شده و توسط من ویرایش شده است.</em></p>
+    </article>
+  </main>
+
+  <footer>
+    <div>© 2026 H. Asadkhanipour</div>
+    <div>
+      <a href="/fa/">صفحه اصلی</a>
+      <a href="/articles/ai-era-software/" lang="en" hreflang="en">English</a>
+      <a href="#top">بازگشت به بالا</a>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var STORAGE_KEY = 'site-theme';
+  var L = {"toLight": "تغییر به تم روشن", "toDark": "تغییر به تم تیره", "light": "روشن", "dark": "تیره"};
+  var root = document.documentElement;
+  var toggle = document.getElementById('themeToggle');
+  var label = document.getElementById('themeLabel');
+  var meta = document.querySelector('meta[name="theme-color"]');
+
+  function safeGet(){
+    try { return window.localStorage.getItem(STORAGE_KEY); }
+    catch(e){ return null; }
+  }
+  function safeSet(value){
+    try { window.localStorage.setItem(STORAGE_KEY, value); }
+    catch(e){ /* storage unavailable */ }
+  }
+
+  function apply(theme){
+    if(theme === 'light'){
+      root.setAttribute('data-theme', 'light');
+      label.textContent = L.dark;
+      toggle.setAttribute('aria-label', L.toDark);
+      if(meta){ meta.setAttribute('content', '#F7F5F0'); }
+    } else {
+      root.removeAttribute('data-theme');
+      label.textContent = L.light;
+      toggle.setAttribute('aria-label', L.toLight);
+      if(meta){ meta.setAttribute('content', '#0F1419'); }
+    }
+  }
+
+  var saved = safeGet();
+  var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+  apply(saved || (prefersLight ? 'light' : 'dark'));
+
+  toggle.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+    var next = current === 'light' ? 'dark' : 'light';
+    apply(next);
+    safeSet(next);
+  });
+})();
+</script>
+</body>
+</html>
