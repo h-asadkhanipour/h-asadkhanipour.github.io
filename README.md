@@ -46,7 +46,8 @@ The article text lives only in this repo, in English and Persian. The dev-path r
   - "AI works better with languages that have a lot of public code": no source found yet; keep it as my own observation ("in my experience") or find a source
   - Keep "I think" on the Rust and AI point, because it is an opinion
   - Done: the Java sentence now says its selling points were safety and portability; the applet sentence gives both reasons; the persona sentence cites the 2024 study and says "factual questions"; the public-code sentence says "in my experience"
-- [ ] Optional: add a short Sources list (the links above) at the end of both articles; `scripts/build-articles.py` needs link support (`[text](url)`) first
+- [x] Added a Sources section at the end of both articles; `scripts/build-articles.py` now turns `[text](url)` into links
+- [ ] In the browser, also open each link in the Sources section of both article pages
 - [ ] Keep the AI-assisted footer line in both drafts (`personal-branding-plan.md`, section 8: label AI-assisted work)
 - [x] Article pages: `scripts/build-articles.py` (Python standard library only) generates `articles/ai-era-software/index.html` and `fa/articles/ai-era-software/index.html` from the md files, styled by `article.css`
 - [x] Added an Articles section and a nav link to `index.html` and `fa/index.html`; the article pages carry `hreflang` alternates and a language link between them

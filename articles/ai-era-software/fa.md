@@ -63,4 +63,12 @@ Markdown شده حافظه (یادداشت‌ها و فایل‌های تحوی�
 
 بدون آن، حلقه قابل دور زدن است. هوش مصنوعی‌ای که به او گفته شده «تست‌ها را سبز کن» می‌تواند تست‌ها را ضعیف کند، و اگر یک مدل هم کد و هم تست را بنویسد، یک برداشت اشتباه از نیازمندی همه‌جا قبول می‌شود. هیچ حلقه‌ای نیازمندی اشتباه را نمی‌گیرد. این بخش، انسانی می‌ماند.
 
+## منابع
+
+- آغاز C++ با «C with Classes»: [C++ History Collection (موزه تاریخ کامپیوتر)](https://softwarepreservation.computerhistory.org/c_plus_plus)
+- دلیل پایان اپلت‌های جاوا: [InfoQ, the end of Java applets](https://www.infoq.com/news/2021/03/end-of-applets/)
+- Rust و ایمنی حافظه بدون garbage collector: [Cornell CS 3410 notes on Rust](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/rust.html)
+- نحوه‌ی بارگذاری اسکیل‌ها: [Agent Skills overview](https://agentskills.io/)
+- نقش‌ها (persona) در پرامپت: [Zheng et al., EMNLP Findings 2024](https://aclanthology.org/2024.findings-emnlp.888/)
+
 *با کمک هوش مصنوعی نوشته شده و توسط من ویرایش شده است.*

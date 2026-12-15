@@ -63,4 +63,12 @@ The value of a language is now the quality of the feedback it gives. The human j
 
 Without that, the loop can be gamed. An AI told to make the tests pass can weaken the tests, and if one model writes both the code and the tests, a misunderstood requirement passes everywhere. No loop catches a wrong requirement. That part stays human.
 
+## Sources
+
+- C++ began as "C with Classes": [C++ History Collection (Computer History Museum)](https://softwarepreservation.computerhistory.org/c_plus_plus)
+- Why Java applets ended: [InfoQ, the end of Java applets](https://www.infoq.com/news/2021/03/end-of-applets/)
+- Rust and memory safety without a garbage collector: [Cornell CS 3410 notes on Rust](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/rust.html)
+- How skills are loaded: [Agent Skills overview](https://agentskills.io/)
+- Personas in prompts: [Zheng et al., EMNLP Findings 2024](https://aclanthology.org/2024.findings-emnlp.888/)
+
 *Drafted with AI assistance and edited by me.*

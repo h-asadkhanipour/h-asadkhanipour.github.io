@@ -181,6 +181,11 @@ TEMPLATE = r"""<!DOCTYPE html>
 def inline(text):
     text = html.escape(text, quote=False)
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
+    text = re.sub(
+        r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
+        r'<a href="\2" rel="noopener">\1</a>',
+        text,
+    )
     text = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", text)
     return text
 
