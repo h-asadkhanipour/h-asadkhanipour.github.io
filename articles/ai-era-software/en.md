@@ -1,12 +1,12 @@
 # The language matters less than the feedback loop
 
-*My view on what changes in software development when AI writes most of the code, based on my own projects.*
+*How does software development change when AI writes most of the code? My view, based on my own projects.*
 
 ## 1. Why programming languages kept changing
 
 Every new programming language solved the problem that hurt most at the time. C grew out of B, which came from BCPL, and gave programmers speed and control. As programs grew, C++ added classes so that large code could be organized. Java then offered garbage collection and a portable virtual machine: one program for many machines, and no manual memory bugs. Its selling points were safety and portability. Java applets were a bold idea for running code in the browser, but they did not last, because of security problems and because browsers removed plugin support, and JavaScript took over the browser instead.
 
-After that, the biggest problem in programming changed. For most applications the machine was fast enough, but coordinating the people on a team was hard. So the industry produced frameworks (Spring, Django, FastAPI) and working methods (domain-driven design, test-driven development, spec-driven development). Better programming languages kept appearing, but choosing a language alone was no longer the biggest factor in improving the work.
+After that, the biggest problem in programming changed. For most applications the machine was fast enough, but coordinating the people on a team was hard. So the industry produced frameworks (Spring, Django, FastAPI) and working methods (domain-driven design or DDD, test-driven development or TDD, spec-driven development or SDD). Better programming languages kept appearing, but choosing a language alone was no longer the biggest factor in improving the work.
 
 ## 2. What AI changes
 
@@ -24,14 +24,14 @@ Put each rule in the cheapest layer that can enforce it:
 
 1. A script, alias, hook or CI job: deterministic and free.
 2. An always-loaded rules file: short rules needed every time.
-3. A skill: a situational procedure that needs judgment, ideally called by me by name.
+3. A skill: a situational procedure that needs judgment. It is an instruction file the model loads only when needed, ideally called by me by name.
 4. A one-off prompt.
 
 Example: a quick "save" commit is a shell alias, not AI. A milestone commit with a good message is a skill I call when a checklist item is done. The full test suite runs in CI, not in every AI round.
 
 A skill is a procedure plus domain knowledge. A line like "act as a senior developer" adds little on its own; a 2024 study found that personas in system prompts did not improve accuracy on factual questions. What decides whether a skill gets used is its short description, because that is what the model reads to decide whether to load the rest of the file.
 
-## 4. The ocean of md files
+## 4. The ocean of Markdown (md) files
 
 Markdown became memory (notes and handoff files between sessions), instructions (rules files and skills) and requirements (specs and checklists). It works because it is plain text: it can be diffed, versioned, and read by humans and models.
 
@@ -53,7 +53,7 @@ Mixing them is not a compromise. Each one fits the kind of error I fear in that 
 
 ## 6. My workflow
 
-I write the md first, then the code, then I ask the AI to explore the code and save the result back into md. The final check is a diagram of the code, to see that its logic is what I wanted. I never trust the AI with the frontend: I inspect it myself and send screenshots with a UI/UX audit prompt.
+I write the md first, then the code, then I ask the AI to explore the code and save the result back into md. The final check is a diagram of the code, to see that its logic is what I wanted. I never leave the frontend to the AI alone: I inspect it myself and send screenshots to the AI with a UI/UX audit prompt.
 
 Everything is tracked in a checklist, which is the single source of truth. Each item is done in a fresh session: I give the project structure, a fixed reply format and the checklist, so the work survives lost context. I call this checklist driven design. It says nothing about code structure (that is left to DDD or whatever fits); it controls how work is tracked and finished.
 
